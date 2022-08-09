@@ -1,9 +1,9 @@
 ### fabrice
-worked on project 85=-90 done
-reviewed notes for quizz
+##worked on project 85=-90 done
+#reviewed notes for quizz
 no blockers
 goals: testm, QC
-
+``
 reggi
 went over Java lists, PLPG/sql
 pillar of OO
