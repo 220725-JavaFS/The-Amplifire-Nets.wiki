@@ -42,3 +42,25 @@ Rashad: start thinking of ideas what doing project, list tables for DB'
 Reginald: figure out what is required, brainstorm
 
 
+Kyle : worked on custom list
+no blockers
+goal: organize for project
+Reginald: didn't do much yesterday
+goal: work on project
+
+Carlos
+yesterday, liked reflections API found it useful but not often
+JUnit testing is straightforward
+blockers: none
+goals: self-study; confident about QC code challenge but not so much about SQL
+
+
+Fabrice Johnson
+learned debug information
+kstudying previous demos
+no blocker
+goals: meet after project
+
+Rashadd: worked on project, took notes;
+no blockers:
+goals: planning out and learning more about project
