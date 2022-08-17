@@ -1,5 +1,3 @@
-# Standup Summary 8/15 - 8/19
-
 ### Monday 8/15 - No Standups necessary
 
 ***
