@@ -1,4 +1,4 @@
-> Monday 8/15 - No Standups necessary
+> ## Monday 8/15 - No Standups necessary
 
 ***
 
