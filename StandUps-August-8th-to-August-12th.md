@@ -1,4 +1,4 @@
-### Tuesday 8/8
+### Monday 8/8
 * Fabrice: Worked on project, 85-90% done. Reviewed notes for quiz. No blockers. Today I will prep for QC
 
 * Reggie: Went over Java lists, PLPG/sql, and pillars of OOP. No blockers. Worked on Project.
