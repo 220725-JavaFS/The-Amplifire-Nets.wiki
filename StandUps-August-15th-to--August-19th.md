@@ -1,8 +1,10 @@
-> ## Monday 8/15 - No Standups necessary
+# Standup Summary 8/15 - 8/19
+
+### Monday 8/15 - No Standups necessary
 
 ***
 
-> Tuesday 8/16 
+### Tuesday 8/16 
 * Fabrace Josheph: Yesterday took care of the quiz and coding challenge. Spent time yesterday going over the quiz topics that he missed and brainstorming for the project. No blockers.
 * Reginald Curtis: Yesterday most of his time spent on studying for QC and coding challenge. started working on project no blockers. 
 * Rashad Ricketts: Went over notes and study guide yesterday. is hoping Tim spends some time going in detail about the project overview. no blockers
@@ -11,5 +13,5 @@
 
 ***
 
-> Wednesday 8/17
+### Wednesday 8/17
 * Kyle Irwin: Installed Tomcat 9 binaries from Apache as linux system install of Tomcat 9 doesn't play well with Eclipse. Practiced some HackerRank challenges. No blockers. Today I will wrap up writing the beginnings of the ORM using the reflection library in Java.
