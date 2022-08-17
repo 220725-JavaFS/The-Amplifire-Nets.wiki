@@ -13,3 +13,4 @@
 
 ### Wednesday 8/17
 * Kyle Irwin: Installed Tomcat 9 binaries from Apache as linux system install of Tomcat 9 doesn't play well with Eclipse. Practiced some HackerRank challenges. No blockers. Today I will wrap up writing the beginnings of the ORM using the reflection library in Java.
+* Rashad Ricketts: Yesterday we went over the quiz, we learned about coding to a web server, and using Tomcat 9. No Blockers. Today, I plan on working more on Project 1.
