@@ -1,66 +1,38 @@
-### fabrice
-##worked on project 85=-90 done
-#reviewed notes for quizz
-no blockers
-goals: testm, QC
-``
-reggi
-went over Java lists, PLPG/sql
-pillar of OO
-worked on project
-no blocker
+### Tuesday 8/8
+* Fabrice: Worked on project, 85-90% done. Reviewed notes for quiz. No blockers. Today I will prep for QC
 
-Kyle
-rashad
-worked on project
-blockers: errors on project 00 slowed
-goal: studied for quizz, ready for one on one and work on project
+* Reggie: Went over Java lists, PLPG/sql, and pillars of OOP. No blockers. Worked on Project.
 
+* Kyle : Worked on project. No blockers. Today I'd like to finish the project, generate some fake data, and do some testing.
 
+* Rashad: Worked on project. Had some errors on the project which served as blockers. Today I'll study for the upcoming quiz, prepare for 1-1s, and work on the project. 
 
+* Carlos: Worked on project, but didn't finish as much as I'd like. Today I'd like to finish as I'm close to being done. I still need to generate some data.
 
-Kyle Irwin
-worked on project 
-no blockers
-finish project, generate data, test project
+***
 
-Jacobo
+### Thursday 08/11
 
-carlos
-worked on project a little didn't get as much as I wanted
-blockers: no technical blockers
-today: close to finishing project; need data
-
-
-
-Thursday 08/11/22
-SPRINT PLANNING
-Fabrice will do library of sneakers
-Kyle doesn't know where the input will come from, start with tables 
-Carlos: will send a delete request to an end point, some orm's create tables for you
-Rashad: start thinking of ideas what doing project, list tables for DB'
-Reginald: figure out what is required, brainstorm
-
-
-Kyle : worked on custom list
+* Kyle : worked on custom list
 no blockers
 goal: organize for project
-Reginald: didn't do much yesterday
+
+* Reginald: didn't do much yesterday
 goal: work on project
 
-Carlos
+* Carlos
 yesterday, liked reflections API found it useful but not often
 JUnit testing is straightforward
 blockers: none
 goals: self-study; confident about QC code challenge but not so much about SQL
 
 
-Fabrice Johnson
+* Fabrice Johnson
 learned debug information
 kstudying previous demos
 no blocker
 goals: meet after project
 
-Rashadd: worked on project, took notes;
+* Rashadd: worked on project, took notes;
 no blockers:
 goals: planning out and learning more about project
