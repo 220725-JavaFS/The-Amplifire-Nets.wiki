@@ -21,5 +21,5 @@
 ***
 
 ### Thursday 8/18
-*
+* Kyle Irwin: Didn't work on much yesterday, so no blockers. Today I'd like to make some headway on the project1.
 
