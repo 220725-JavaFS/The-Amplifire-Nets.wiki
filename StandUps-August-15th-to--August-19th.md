@@ -22,4 +22,4 @@
 
 ### Thursday 8/18
 * Kyle Irwin: Didn't work on much yesterday, so no blockers. Today I'd like to make some headway on the project1.
-
+* Fabrice: yesterday I tool notes, no blockers, start on project1 today
