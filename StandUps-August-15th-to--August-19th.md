@@ -18,3 +18,8 @@
 * Carlos Macias Cusiter: Yesterday we went over the quiz, and then started Java Servlets. has a blocker with scoop installing the wrong versions of tomcat. and today I want to get further into backend technologies
 * Fabrice: Yesterday, had to leave the work day to be with my family. Currently trying to install Tomcat 9 on my mac, hopefully move forward with my project.
 
+***
+
+### Thursday 8/18
+*
+
