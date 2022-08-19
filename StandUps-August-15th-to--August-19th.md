@@ -26,3 +26,8 @@
 * Emil Jacobo: planned route towards getting caught up. I expect Java lecture to finish up today. Blockers: still in a little bit of pain but taking my meds; Goal: get caught up while staying up to date on DevOps
 * Rashad Ricketts: Yesterday, we took notes and did a demonstration on Jackson. No blockers. Today, I plan on working more on Project 1.
 * Reginald Curtis: Worked on the project after class, had to change some packages around to accommodate how the demonstration showcased them. Today plan to get project to function like the demo, no blockers.
+
+***
+
+### Friday 8/19
+* Kyle Irwin: Studied up on reflection library. No blockers. Today I'd like to actually start writing some code for the ORM.
