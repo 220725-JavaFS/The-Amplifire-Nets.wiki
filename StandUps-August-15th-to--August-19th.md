@@ -32,3 +32,4 @@
 ### Friday 8/19
 * Kyle Irwin: Studied up on reflection library. No blockers. Today I'd like to actually start writing some code for the ORM.
 * Rashad Ricketts: Yesterday, we took notes on DevOps and did a demonstration on Jenkins. No Blockers. Today, I will add more progress to my project.
+* Reginald Curtis: Reviewed notes on Jackson and mvc. Will continue to work on project, no blockers
