@@ -7,4 +7,5 @@
 ### Tuesday 8/23
 * Kyle: Packaged the webapp into a WAR to run directly from Tomcat's webapps folder. Ran into an issue where Eclipse doesn't seem to be able to import my local JARs from .m2 folder correclty, thus causing the app not to work. I plan to finish up the web app and begin unit testing.
 * Rashad Ricketts: Yesterday, we did QC and two quizzes. Also I worked on my project. The only blocker I had was issues with creating an ORM. Today, I plan on doing more research on creating ORMs.
+
 *Fabrice J. : hope to move forward with my ORM, and continue to digest the new terminology we learn.
