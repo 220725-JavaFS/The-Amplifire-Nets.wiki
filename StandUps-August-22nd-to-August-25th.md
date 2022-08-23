@@ -10,3 +10,4 @@
 * Rashad Ricketts: Yesterday, we did QC and two quizzes. Also I worked on my project. The only blocker I had was issues with creating an ORM. Today, I plan on doing more research on creating ORMs.
 * Fabrice J. : hope to move forward with my ORM, and continue to digest the new terminology we learn.
 * Carlos: Had some blockers last night with the custom JAR not being packaged into my web app correctly. Didn't get much done because of that issue. Hope to address it before the end of work today, so I can get moving with the rest of my project.
+* Reginald Curtis: Took notes on QC yesterday after taking the quiz. Worked a little on project after QC. No real blockers.
