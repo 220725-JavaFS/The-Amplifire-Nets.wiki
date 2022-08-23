@@ -2,7 +2,9 @@
 * Kyle: Worked on the ORM over the weekend. Ran into some issues with finding an efficient way to create SQL strings using reflection. Today I plan on finishing up the ORM and packaging it for use in the web app.
 * Rashad Ricketts: Yesterday, I worked on the project and made good progress on the web application. No major blockers. Today, I plan on doing one-on-ones, taking the quiz, and doing the QC assessment.
 * Reginald Curtis: Worked on webapp for the project over the weekend, No blockers. Will try to work on the ORM for the project today.
+*Fabrice J. : still working on my project, I'm satisfied with my new DB, im still working on my ORM. i should be done in the next couple pod days 
 ***
 ### Tuesday 8/23
 * Kyle: Packaged the webapp into a WAR to run directly from Tomcat's webapps folder. Ran into an issue where Eclipse doesn't seem to be able to import my local JARs from .m2 folder correclty, thus causing the app not to work. I plan to finish up the web app and begin unit testing.
 * Rashad Ricketts: Yesterday, we did QC and two quizzes. Also I worked on my project. The only blocker I had was issues with creating an ORM. Today, I plan on doing more research on creating ORMs.
+*Fabrice J. : hope to move forward with my ORM, and continue to digest the new terminology we learn.
