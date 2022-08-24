@@ -16,3 +16,4 @@
 * Kyle: Nearly done with writing all the servlets for the web app. I tried parsing path parameters but ran into some issues with the logic. I'd like, ultimately, to have one endpoint with a wildcard path parameter as it's cleaner; I'll work on that today.
 * Rashad Ricketts: Yesterday, we learned about HTML, CSS, BootStrap, and I worked on my project. No blockers. Today, I plan on learning about javascript and working more on my project.
 * Reginald: Worked more on the WebApp for the project yesterday, want to finish up on the ORM today. No blockers.
+* Carlos: Yesterday, I finally cleared my technical blocker for project 1, and began making some headway on the servlets. Today my goal is to finish that section of the project and have the rest of our time before monday to him some stretch goal and do testing. 
