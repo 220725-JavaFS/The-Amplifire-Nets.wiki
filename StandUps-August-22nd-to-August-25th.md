@@ -14,3 +14,4 @@
 ***
 ### Wednesday 8/24
 * Kyle: Nearly done with writing all the servlets for the web app. I tried parsing path parameters but ran into some issues with the logic. I'd like, ultimately, to have one endpoint with a wildcard path parameter as it's cleaner; I'll work on that today.
+* Rashad Ricketts: Yesterday, we learned about HTML, CSS, BootStrap, and I worked on my project. No blockers. Today, I plan on learning about javascript and working more on my project.
