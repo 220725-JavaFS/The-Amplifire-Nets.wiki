@@ -11,3 +11,6 @@
 * Fabrice J. : hope to move forward with my ORM, and continue to digest the new terminology we learn.
 * Carlos: Had some blockers last night with the custom JAR not being packaged into my web app correctly. Didn't get much done because of that issue. Hope to address it before the end of work today, so I can get moving with the rest of my project.
 * Reginald Curtis: Took notes on QC yesterday after taking the quiz. Worked a little on project after QC. No real blockers.
+***
+### Wednesday 8/24
+* Kyle: Nearly done with writing all the servlets for the web app. I tried parsing path parameters but ran into some issues with the logic. I'd like, ultimately, to have one endpoint with a wildcard path parameter as it's cleaner; I'll work on that today.
