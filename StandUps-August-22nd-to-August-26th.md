@@ -21,3 +21,6 @@
 ### Thursday 8/25
 * Rashad Ricketts: Yesterday, we met with Fidelity and learned about JavaScript. I had no blockers. Today, I plan on improving my project as much as possible before the due date.
 * Reginald: Yesterday after meeting with Fidelity, I almost finished with the webapp portion of the project, still need to work on the ORM and get it finished, no blockers. 
+***
+### Friday 8/26
+* Rashad Ricketts: Yesterday, I worked on my project. No blockers. Today, I plan on taking notes and learning more about JS.
