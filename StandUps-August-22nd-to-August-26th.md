@@ -21,6 +21,7 @@
 ### Thursday 8/25
 * Rashad Ricketts: Yesterday, we met with Fidelity and learned about JavaScript. I had no blockers. Today, I plan on improving my project as much as possible before the due date.
 * Reginald: Yesterday after meeting with Fidelity, I almost finished with the webapp portion of the project, still need to work on the ORM and get it finished, no blockers. 
+* Kyle: Yesterday I figured out how to use Jenkins to package the webapp into a WAR on my EC2 instance. I ran into a blocker where the WAR wouldn't package as it couldn't find my ORM locally (as it doesn't exist on the EC2 machine). I plan to use Jenkins to create a Cont. Deployment pipeline for packaging a JAR of my ORM on EC2.
 ***
 ### Friday 8/26
 * Rashad Ricketts: Yesterday, I worked on my project. No blockers. Today, I plan on taking notes and learning more about JS.
