@@ -26,3 +26,4 @@
 ***
 ### Friday 8/26
 * Rashad Ricketts: Yesterday, I worked on my project. No blockers. Today, I plan on taking notes and learning more about JS.
+* Reginald: Continued to work on the project yesterday. Will continue to work on the project today and throughout the weekend.
