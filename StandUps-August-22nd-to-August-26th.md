@@ -27,3 +27,4 @@
 ### Friday 8/26
 * Rashad Ricketts: Yesterday, I worked on my project. No blockers. Today, I plan on taking notes and learning more about JS.
 * Reginald: Continued to work on the project yesterday. Will continue to work on the project today and throughout the weekend.
+* Carlos: Close to finishing the project, no blockers. looking forward to using JavaScript, and finishing the lecture side of JS. Need to do testing on my project over the weekend.
