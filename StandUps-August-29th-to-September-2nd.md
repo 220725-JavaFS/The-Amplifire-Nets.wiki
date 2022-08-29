@@ -1,0 +1,2 @@
+### Monday 8/29
+*Rashad Ricketts: What I learned from this project is using reflection, dealing with testing, etc. How I plan to prepare for the next project it by starting early and doing more research on topics I struggle with earlier.
