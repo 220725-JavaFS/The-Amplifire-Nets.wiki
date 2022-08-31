@@ -4,3 +4,6 @@
 * Reginald Curtis: Learning how to use Reflection and JUnit mocking for the project gave good insite on how the backend works. My biggest
 issue was trying to figure out how the ORM needed to be structured and the best way to resolve this issue for future projects is to better discuss
 issues with others.
+
+### Wednesday 8/31
+* Rashad Ricketts: Yesterday, we took notes on angular and discussed our project 2 requirements. No blockers. Today, I plan on learning more about nodeJS and Angular.
