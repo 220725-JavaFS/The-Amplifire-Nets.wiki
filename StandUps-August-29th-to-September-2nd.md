@@ -7,3 +7,4 @@ issues with others.
 
 ### Wednesday 8/31
 * Rashad Ricketts: Yesterday, we took notes on angular and discussed our project 2 requirements. No blockers. Today, I plan on learning more about nodeJS and Angular.
+* Carlos Cusiter: Yesterday we talked about how Javascript will be able to be run outside of the browser with node, and how we can use TypeScript to make JS more object safe. No blockers yet, I'm planning on at least building out some basic elements for our project tonight.
