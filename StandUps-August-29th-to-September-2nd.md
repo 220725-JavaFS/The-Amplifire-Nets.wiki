@@ -4,6 +4,7 @@
 * Reginald Curtis: Learning how to use Reflection and JUnit mocking for the project gave good insite on how the backend works. My biggest
 issue was trying to figure out how the ORM needed to be structured and the best way to resolve this issue for future projects is to better discuss
 issues with others.
+* Kyle: I learned a lot about configuring Jenkins jobs, and the workflow for building a war on the server side. There is a need to build all the dependencies first (duh) before you build the war. I learned to set up web hooks and configure basic maven steps in the build process. I also learned a sneaky way to configure environment variables when tomcat is running as a systemd service. In short, **your war will not be able to pick up environment variables you set in the terminal, .bashrc, .bash_profile, etc.** You have to configure a certain file that systemd services will scan as they are started. In the future I'd like to have a smarter way of parsing path parameters, perhaps using OOP principles to create a url/uri object that can do more sophisticated checking.
 
 ### Wednesday 8/31
 * Rashad Ricketts: Yesterday, we took notes on angular and discussed our project 2 requirements. No blockers. Today, I plan on learning more about nodeJS and Angular.
