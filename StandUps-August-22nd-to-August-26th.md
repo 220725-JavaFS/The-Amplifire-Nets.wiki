@@ -28,3 +28,4 @@
 * Rashad Ricketts: Yesterday, I worked on my project. No blockers. Today, I plan on taking notes and learning more about JS.
 * Reginald: Continued to work on the project yesterday. Will continue to work on the project today and throughout the weekend.
 * Carlos: Close to finishing the project, no blockers. looking forward to using JavaScript, and finishing the lecture side of JS. Need to do testing on my project over the weekend.
+* Kyle: Finished up details on the project. Made next to last push. Only blocker is not being able to get environment variables working on EC2. I plan to do some digging to resolve the environment variables as that's how I'm initializing my connection utility.
