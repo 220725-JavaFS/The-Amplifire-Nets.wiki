@@ -18,3 +18,4 @@ issues with others.
 ### Thursday 9/1
 * Rashad Ricketts: Yesterday, we obtained a lot of information on using Angular and took notes. No Blockers. Today, I plan on doing more researching on Angular to understand it better.
 * Kyle: Yesterday we learned the beginnings of Angular, and it's clear I'll need to consult an external source as a reference as there seems to be many moving parts to an Angular system. Only blocker so far is an overwhelming feeling of not knowing Angular already. I plan to read through the Angular documentation and/or watch a few videos to get a higher level understanding of the overall structure of an Angular setup.
+* Reginald: Learned a little on the basic file structure of Angular yesterday, had some blockers while setting up my own but ended up sorting them out. Want to continue looking over Angular today.
