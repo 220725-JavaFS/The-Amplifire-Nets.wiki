@@ -11,8 +11,10 @@ issues with others.
 ### Wednesday 8/31
 * Rashad Ricketts: Yesterday, we took notes on angular and discussed our project 2 requirements. No blockers. Today, I plan on learning more about nodeJS and Angular.
 * Carlos Cusiter: Yesterday we talked about how Javascript will be able to be run outside of the browser with node, and how we can use TypeScript to make JS more object safe. No blockers yet, I'm planning on at least building out some basic elements for our project tonight.
+* Kyle: I've been reading through Javascript: The Definitive Guide by Flanagan to get a deeper appreciation for some of the nuances of JavaScript since the ES6 release. No blockers so far as we've only been loosely talking about the project and mulling over rough ideas. I plan to continue reading through the book up to the section on asynchronous JavaScript.
 
 ***
 
 ### Thursday 9/1
 * Rashad Ricketts: Yesterday, we obtained a lot of information on using Angular and took notes. No Blockers. Today, I plan on doing more researching on Angular to understand it better.
+* Kyle: Yesterday we learned the beginnings of Angular, and it's clear I'll need to consult an external source as a reference as there seems to be many moving parts to an Angular system. Only blocker so far is an overwhelming feeling of not knowing Angular already. I plan to read through the Angular documentation and/or watch a few videos to get a higher level understanding of the overall structure of an Angular setup.
