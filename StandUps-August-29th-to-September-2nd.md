@@ -23,3 +23,4 @@ issues with others.
 
 ### Friday 9/2
 * Rashad Ricketts: Yesterday, we completed our "todos" demo with angular. No Blockers. This weekend, we plan on starting our project 1 front-end.
+* Carlos Cusiter: Finished up our Angular lessons yesterday, no blockers. working on developing a Trello board for our project and gonna aim to have a lot of the front end laid out by the end of our weekend.
