@@ -8,4 +8,6 @@
 ### Wednesday 9/7
 * Rashad Ricketts: Yesterday, we took the quiz, did QC, and I worked on the project. No blockers. Today, I plan on progressing more on the project.
 ### Thursday 9/8
-* Rashad Ricketts: Yesterday, we learned about Spring Boot and SpringMVC. No blockers. Today, I plan on taking more notes, learning about Spring, and working on project 2. 
+* Rashad Ricketts: Yesterday, we learned about Spring Boot and SpringMVC. No blockers. Today, I plan on taking more notes, learning about Spring, and working on project 2.
+* Reginald: Worked on the project after learning about Spring, no blockers. Plan to continue working on the project today.
+### Friday 9/9 
