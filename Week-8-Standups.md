@@ -11,3 +11,6 @@
 ### Wednesday 9/14
 * Rashad Ricketts: Yesterday, we were introduced to Project 3 and I studied interview notes. No blockers. Today, I plan on us progressing more on project 3, maybe talk about the dependencies and objects that will be need throughout the program.
 * Kyle: Introduced to the capstone project and determined group leaders/roles. I have a blocker in that I'm not sure which method for dockerizing the front end will be the best. I plan to read up more on Docker and find a method for deploying an Angular application on EC2 with a container and Jenkins.
+
+### Thursday 9/15
+* Rashad Ricketts: Yesterday, we meet with Fidelity and the previous cohort and gained tons of information. Also, I studied for interview prep. No blockers. Today I plan on progressing more on the project.
